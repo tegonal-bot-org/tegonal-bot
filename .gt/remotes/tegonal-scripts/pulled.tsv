@@ -1,6 +1,5 @@
 #@ Version: 1.4.0
 tag	file	relativeTarget	tagFilter	hasPlaceholder	excludeFilesMatching	sha512
-v5.3.1	src/utility/http.sh	../lib/tegonal-scripts/src/utility/http.sh	.*	false	^$	0ef5794fbe99e1942a5ad09d313d854addc023de23713ee53d6eee89f93f053229fa15a0d29ed891c90bf7dd761bda876a3e4cfa11d338d1dd49308d588038ea
 v6.0.0	src/utility	../lib/tegonal-scripts/src/utility	.*	false	^$	is_a_tracking_directory
 v6.0.0	src/utility/array-utils.sh	../lib/tegonal-scripts/src/utility/array-utils.sh	.*	false	^$	6d75c0c3f99bc91bd60e73e3a89ccf30b2bf1fb1aa1fec6628ccb7bb8dccc1a92394fee3afea8cc45f993815c826dc3b2b95192458310a7cb1992404e086da0f
 v6.0.0	src/utility/ask.sh	../lib/tegonal-scripts/src/utility/ask.sh	.*	false	^$	a29614f488c08ee1b89d73e6f9364c41df16a0394dc39d8f096241052db2f183e53a97599abfff92f0a34eeb93cce654a631b008ace328983987d406dcb2bbb4
